@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelenAgritech | AI for Ethiopia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade { animation: fadeIn 0.6s ease-out forwards; }
+        .nav-link { transition: all 0.3s ease; position: relative; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 0; background-color: #facc15; transition: width 0.3s; }
+        .nav-link:hover::after { width: 100%; }
+        .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-slate-900">
+
+    <nav class="bg-green-800/95 glass text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <a href="/" class="text-2xl font-black tracking-tighter hover:scale-105 transition-transform">
+                HELEN<span class="text-yellow-400">AGRITECH</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest items-center">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/ai-detection" class="nav-link">AI Detection</a>
+                <a href="/market" class="nav-link">Market</a>
+                <a href="/weather" class="nav-link">Weather</a>
+                <a href="/news" class="nav-link">News</a>
+                <a href="/about" class="nav-link">About</a>
+                <a href="/login" class="bg-yellow-400 text-green-900 px-5 py-2.5 rounded-xl font-black hover:bg-white hover:text-green-900 transition-all shadow-md">LOGIN</a>
+            </div>
+            <button class="md:hidden text-yellow-400 text-2xl">☰</button>
+        </div>
+    </nav>
+
+    <div class="animate-fade">
+        {% block content %}{% endblock %}
+    </div>
+
+    <footer class="bg-green-950 text-white/40 py-12 text-center text-xs">
+        <p class="font-bold tracking-widest uppercase mb-2">© 2026 HELENAGRITECH</p>
+        <p>Innovation for Sustainable Ethiopian Agriculture</p>
+    </footer>
+</body>
+</html>

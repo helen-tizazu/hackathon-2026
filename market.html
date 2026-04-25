@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main class="container mx-auto py-10 px-6 max-w-6xl bg-white">
+    
+    <div class="bg-green-900 p-10 rounded-[3rem] shadow-2xl text-white mb-12 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+        <div class="relative z-10">
+            <h1 class="text-4xl md:text-5xl font-black uppercase tracking-tighter italic">Market Dashboard</h1>
+            <p class="text-green-300 font-bold text-sm uppercase tracking-widest mt-2">Live Crop Valuations: Ethiopian Trade Hubs</p>
+        </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+        <div class="bg-slate-50 p-6 rounded-3xl border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-green-100 text-green-700 rounded-full flex items-center justify-center text-xl">📊</div>
+            <div>
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Price Status</p>
+                <p class="text-lg font-black text-green-950 uppercase">Live Feed</p>
+            </div>
+        </div>
+        <div class="bg-slate-50 p-6 rounded-3xl border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-yellow-100 text-yellow-700 rounded-full flex items-center justify-center text-xl">🌾</div>
+            <div>
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Teff (White)</p>
+                <p class="text-lg font-black text-green-950 uppercase">Stable</p>
+            </div>
+        </div>
+        <div class="bg-slate-50 p-6 rounded-3xl border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-xl">📈</div>
+            <div>
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Market Demand</p>
+                <p class="text-lg font-black text-green-950 uppercase">High</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-[2.5rem] border border-slate-100 shadow-xl overflow-hidden">
+        <div class="p-8 border-b border-slate-50 flex justify-between items-center bg-slate-50/50">
+            <h3 class="text-sm font-black text-green-950 uppercase tracking-widest">Current Market Prices (ETB)</h3>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Updated 10m ago</span>
+        </div>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-white text-slate-400 text-[10px] font-black uppercase tracking-[0.2em]">
+                        <th class="p-6 border-b border-slate-50">Crop Variety</th>
+                        <th class="p-6 border-b border-slate-50 text-center">Standard Unit</th>
+                        <th class="p-6 border-b border-slate-50 text-center">Avg Price (ETB)</th>
+                        <th class="p-6 border-b border-slate-50 text-center">Daily Trend</th>
+                        <th class="p-6 border-b border-slate-50 text-right">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm font-bold text-green-950">
+                    <tr class="hover:bg-green-50/50 transition-colors group">
+                        <td class="p-6 border-b border-slate-50">Teff (White/Magna)</td>
+                        <td class="p-6 border-b border-slate-50 text-center text-slate-500">Quintal (100kg)</td>
+                        <td class="p-6 border-b border-slate-50 text-center font-black">12,400</td>
+                        <td class="p-6 border-b border-slate-50 text-center"><span class="text-green-500">▲ 2.1%</span></td>
+                        <td class="p-6 border-b border-slate-50 text-right">
+                            <button class="text-green-700 text-[10px] font-black uppercase hover:underline">Details</button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-green-50/50 transition-colors group">
+                        <td class="p-6 border-b border-slate-50">Wheat (Local)</td>
+                        <td class="p-6 border-b border-slate-50 text-center text-slate-500">Quintal (100kg)</td>
+                        <td class="p-6 border-b border-slate-50 text-center font-black">7,200</td>
+                        <td class="p-6 border-b border-slate-50 text-center"><span class="text-red-400">▼ 0.5%</span></td>
+                        <td class="p-6 border-b border-slate-50 text-right">
+                            <button class="text-green-700 text-[10px] font-black uppercase hover:underline">Details</button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-green-50/50 transition-colors group">
+                        <td class="p-6 border-b border-slate-50">Coffee (Jimma Grade 1)</td>
+                        <td class="p-6 border-b border-slate-50 text-center text-slate-500">Kilogram (kg)</td>
+                        <td class="p-6 border-b border-slate-50 text-center font-black">280</td>
+                        <td class="p-6 border-b border-slate-50 text-center"><span class="text-green-500">▲ 4.8%</span></td>
+                        <td class="p-6 border-b border-slate-50 text-right">
+                            <button class="text-green-700 text-[10px] font-black uppercase hover:underline">Details</button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-green-50/50 transition-colors group">
+                        <td class="p-6 border-b border-slate-50">Maize</td>
+                        <td class="p-6 border-b border-slate-50 text-center text-slate-500">Quintal (100kg)</td>
+                        <td class="p-6 border-b border-slate-50 text-center font-black">4,500</td>
+                        <td class="p-6 border-b border-slate-50 text-center text-slate-400">— Stable</td>
+                        <td class="p-6 border-b border-slate-50 text-right">
+                            <button class="text-green-700 text-[10px] font-black uppercase hover:underline">Details</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="mt-8 text-center">
+        <p class="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">Data sourced from ECX Feed & Local Trade Centers</p>
+    </div>
+
+</main>
+{% endblock %}
